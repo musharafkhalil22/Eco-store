@@ -32,7 +32,7 @@ The system allows admins to manage products, categories, and blogs, while users 
 - **Database:** MySQL
 - **Server:** Shared Hosting (cPanel)
 
----
+---*
 
 ## 🚀 Installation & Setup (For Local Development)
 
