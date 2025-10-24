@@ -6,6 +6,10 @@ use App\Http\Controllers\HomeController;
 use App\Http\Controllers\AdminController;
 use App\Http\Controllers\BuyProductController;
 use App\Http\Controllers\BlogController;
+use App\Http\Controllers\PaymentController;
+
+Route::get('/checkout', [PaymentController::class, 'checkout'])->name('checkout');
+Route::post('/charge', [PaymentController::class, 'processPayment'])->name('charge');
 
 Route::get('/', [HomeController::class, 'index'])->name('home');
 
